@@ -1,4 +1,4 @@
-# Hi, I'm Leonardo 👋
+# Hi, I'm Leonardo 
 
 **Software Developer · Cybersecurity · QA**
 
@@ -19,7 +19,7 @@ I'm a final-year Software Development and Information Security Engineering stude
 
 ---
 
-## 📌 Featured Projects
+##  Featured Projects
 
 | Project | Description | Stack |
 |---------|-------------|-------|
@@ -30,25 +30,25 @@ I'm a final-year Software Development and Information Security Engineering stude
 
 ---
 
-## 📜 Certifications
+##  Certifications
 
-- 🔒 **Cisco Networking Academy** — Introduction to Cybersecurity · Endpoint Security · Network Defense · Cybersecurity Administration · System Safeguards · Network Security Fundamentals
-- 🔗 **Blockchain Lab** — PoW/PoS consensus mechanisms, 51% attack simulation, Ethereum Merge analysis (Python)
+-  **Cisco Networking Academy** — Introduction to Cybersecurity · Endpoint Security · Network Defense · Cybersecurity Administration · System Safeguards · Network Security Fundamentals
+-  **Blockchain Lab** — PoW/PoS consensus mechanisms, 51% attack simulation, Ethereum Merge analysis (Python)
 
 ---
 
-## 🌐 Languages
+##  Languages
 
 🇲🇽 Spanish (native) · 🇺🇸 English (C1 — Oxford Certification, Aug 2026)
 
 ---
 
-## 📫 Let's connect
+##  Let's connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/leonardo-arjona)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/Arjonaleo)
 
-<!-- ✏️ Actualiza el link de LinkedIn arriba cuando lo tengas listo -->
+<!--  Actualiza el link de LinkedIn arriba cuando lo tengas listo -->
 
 ---
 
